@@ -122,7 +122,7 @@ Clearly there is a bug in here, lets look at the next diagram and understand thi
 
 So the real issue is we have our `mustang`, we have our `camaro` but we only made a single `engine` object and so only a single `engine` object exists in memory and so the `mustang` and `camaro` were referring to that same `engine` object. So when we changed the data of `mustang` from true to false that is going to change some data in the mustang but erroneously we are also changing data tied to `camaro` as well and thats why it has working of `false`. Its all because we shared the same data between two objects when we probably did not really mean to.
 
-Let's continue this at ![The Goal of Ownership and Borrowing]() Wiki.
+Let's continue this at ![The Goal of Ownership and Borrowing](https://github.com/ldco2016/bank/wiki/The-Goal-of-Ownership-and-Borrowing) Wiki.
 
 
 
