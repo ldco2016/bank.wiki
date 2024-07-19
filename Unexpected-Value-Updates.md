@@ -26,6 +26,10 @@ To really understand what **ownership** does for us, lets do a side project (in 
 
 ![](https://private-user-images.githubusercontent.com/13081018/350446561-4b2ce9ca-7139-454c-bdba-a7873125d879.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjE0MDIxNzksIm5iZiI6MTcyMTQwMTg3OSwicGF0aCI6Ii8xMzA4MTAxOC8zNTA0NDY1NjEtNGIyY2U5Y2EtNzEzOS00NTRjLWJkYmEtYTc4NzMxMjVkODc5LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNDA3MTklMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjQwNzE5VDE1MTExOVomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWZiNGEwODc4OTc1MDQyZTRiYTMzNTE2NDk0MjAyZTM2YTgyM2U1NGFiMjc5NWEzNDA0YzI2OTEwNTViYzA4Y2QmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JmFjdG9yX2lkPTAma2V5X2lkPTAmcmVwb19pZD0wIn0.LvZ35txSx475lXfSBvJBWEdQLs2AFKSYRDKbBE4l-HQ)
 
+The JavaScript version of this program will have a very small bug in it, intentionally. It will be small but nasty and when I rewrite this program in Rust, adding that bug will be completely impossible, so we will not even be able to compile the program. We will quickly learn that the **ownership** system will save us from introducing a bug that can be easily introduced in another programming language.
+
+
+
 
 
 
