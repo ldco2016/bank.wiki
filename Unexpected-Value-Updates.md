@@ -146,6 +146,13 @@ We can enforce the rule to allow multiple things as long as it is read-only.
 
 From Fix #2 the rule can be:
 
+![](https://private-user-images.githubusercontent.com/13081018/350500507-9c9cdb0d-cb84-48b7-90f4-d66b3bbdb968.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjE0MTAwODMsIm5iZiI6MTcyMTQwOTc4MywicGF0aCI6Ii8xMzA4MTAxOC8zNTA1MDA1MDctOWM5Y2RiMGQtY2I4NC00OGI3LTkwZjQtZDY2YjNiYmRiOTY4LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNDA3MTklMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjQwNzE5VDE3MjMwM1omWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTY1NTU2YWUxNjFjNmFhYTFhOGVmMjNhMGZkNzExM2RlM2M5OGY3MWQyOTljMDY5MTJmYjJmOTk0NmIxMmNmN2EmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JmFjdG9yX2lkPTAma2V5X2lkPTAmcmVwb19pZD0wIn0.UriRnPooCpCzMTKKYqRYTYzM8gFccnras9EI3a7j34c)
+
+The lesson is subtle, we never get this bug, if we ensure the value can only be updated if there are no read-only references to it. As soon as we have another object that also references the same object, it introduces this bug.
+
+The two above lessons form the basis of the **ownership** and **borrowing** system:
+
+
 
 
 
