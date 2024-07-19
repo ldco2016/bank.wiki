@@ -152,6 +152,13 @@ The lesson is subtle, we never get this bug, if we ensure the value can only be 
 
 The two above lessons form the basis of the **ownership** and **borrowing** system:
 
+![](https://private-user-images.githubusercontent.com/13081018/350501371-9d5cfc66-b9a3-4ce2-95ec-5f0c5b0ddbe5.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjE0MTAyNDksIm5iZiI6MTcyMTQwOTk0OSwicGF0aCI6Ii8xMzA4MTAxOC8zNTA1MDEzNzEtOWQ1Y2ZjNjYtYjlhMy00Y2UyLTk1ZWMtNWYwYzViMGRkYmU1LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNDA3MTklMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjQwNzE5VDE3MjU0OVomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTE3OTQ2OWY0MmY0ZDUyNjFjNDAzM2U5ZmY3ZTRhZDJjNjY3YWFmNWUyZTVjMGZiYWRlYzdlNTY0ODRhYzFlNDUmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JmFjdG9yX2lkPTAma2V5X2lkPTAmcmVwb19pZD0wIn0.ldrcd5L4bGGDeTVTX9VbLTD5ZzUZonXAkfpcC0xKOo4)
+
+The goal of **ownership** and **borrowing** is to annihilate the possibility of seeing the above bug.
+
+Lesson number one is tied to rule 3,5, and 6:
+
+
 
 
 
