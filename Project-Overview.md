@@ -8,4 +8,4 @@ We will make a struct to represent the bank and another to represent the account
 
 You can see that in the tables below:
 
-[![](https://github.com/ldco2016/bank/blob/master/bank_tables.png)
+![](https://github.com/ldco2016/bank/blob/master/bank_tables.png)
