@@ -18,6 +18,12 @@ Our end goal is to learn these 12 different rules that distill the essence of **
 
 Let's dive in!(again).
 
+![](https://private-user-images.githubusercontent.com/13081018/350445325-a5ab4cc4-eaae-46c6-a397-39b388687f46.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjE0MDE5MTAsIm5iZiI6MTcyMTQwMTYxMCwicGF0aCI6Ii8xMzA4MTAxOC8zNTA0NDUzMjUtYTVhYjRjYzQtZWFhZS00NmM2LWEzOTctMzliMzg4Njg3ZjQ2LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNDA3MTklMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjQwNzE5VDE1MDY1MFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTE3N2YxNDBmOGE4NWY4N2U1OGJlN2I0Y2RiODliZTg3YjQ5NjBlYjEwYzY2ODVhNDVhMmI4ZDIyODZhMGQyMzQmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JmFjdG9yX2lkPTAma2V5X2lkPTAmcmVwb19pZD0wIn0.q1VRDqNzRszhAYGLRit4YXeV12vXZkb3W0bvlAxYBTw)
+
+This blog post makes the argument that the goal of the ownership system in Rust is to limit the ways we can reference and change our data. That will be our working definition of **ownership** and the hope is that this limitation will reduce the number of bugs we put into our program and make our code easier to understand as well. So **ownership** limits the way we reference and change our data.
+
+To really understand what **ownership** does for us, lets do a side project (in JavaScript)!
+
 
 
 
