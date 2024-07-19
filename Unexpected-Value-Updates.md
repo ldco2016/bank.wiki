@@ -118,6 +118,12 @@ Wait a minute, the `camaro` `working` property has been changed to `false`, I di
 
 Clearly there is a bug in here, lets look at the next diagram and understand this bug, which is a trivial bug, but it will help us understand what **ownership** is doing for us.
 
+![](https://private-user-images.githubusercontent.com/13081018/350456961-c009bf86-c810-4209-ab9e-101214d5d663.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjE0MDQzOTksIm5iZiI6MTcyMTQwNDA5OSwicGF0aCI6Ii8xMzA4MTAxOC8zNTA0NTY5NjEtYzAwOWJmODYtYzgxMC00MjA5LWFiOWUtMTAxMjE0ZDVkNjYzLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNDA3MTklMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjQwNzE5VDE1NDgxOVomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWE3NmQ0NDY4NmNhZTA1MzNkOWFkM2NjMzJhOGYzNzZmNDNhNDg0N2ZhMjhjNWRhYjI1N2ViNzM5ZDY3N2EyZmQmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JmFjdG9yX2lkPTAma2V5X2lkPTAmcmVwb19pZD0wIn0.P4HS8pnZnvFPWYvwDlCm9VyudI9ZU1nhTx34ETizja4)
+
+So the real issue is we have our `mustang`, we have our `camaro` but we only made a single `engine` object and so only a single `engine` object exists in memory and so the `mustang` and `camaro` were referring to that same `engine` object. So when we changed the data of `mustang` from true to false that is going to change some data in the mustang but erroneously we are also changing data tied to `camaro` as well and thats why it has working of `false`. Its all because we shared the same data between two objects when we probably did not really mean to.
+
+Let's continue this at ![The Goal of Ownership and Borrowing]() Wiki.
+
 
 
 
