@@ -1,1 +1,6 @@
-The Goal of Ownership and Borrowing
+![](https://private-user-images.githubusercontent.com/13081018/350456961-c009bf86-c810-4209-ab9e-101214d5d663.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjE0MDQzOTksIm5iZiI6MTcyMTQwNDA5OSwicGF0aCI6Ii8xMzA4MTAxOC8zNTA0NTY5NjEtYzAwOWJmODYtYzgxMC00MjA5LWFiOWUtMTAxMjE0ZDVkNjYzLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNDA3MTklMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjQwNzE5VDE1NDgxOVomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWE3NmQ0NDY4NmNhZTA1MzNkOWFkM2NjMzJhOGYzNzZmNDNhNDg0N2ZhMjhjNWRhYjI1N2ViNzM5ZDY3N2EyZmQmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JmFjdG9yX2lkPTAma2V5X2lkPTAmcmVwb19pZD0wIn0.P4HS8pnZnvFPWYvwDlCm9VyudI9ZU1nhTx34ETizja4)
+JavaScript was 100% happy with running that program, no errors at all. So we wrote out completely valid JavaScript and it had that bug in it, but we can run into that bug with many other languages as well, so its not a JavaScript specific bug. 
+
+So how do we solve the problem?
+
+We are going to look at two solutions. The first one while valid, may not be suitable for us.
