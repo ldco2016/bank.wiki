@@ -128,6 +128,10 @@ Here is Fix #1
 
 ![](https://private-user-images.githubusercontent.com/13081018/350496186-bf98fccb-1e2c-42a2-9d28-e6f9e4dce396.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjE0MDkxNzYsIm5iZiI6MTcyMTQwODg3NiwicGF0aCI6Ii8xMzA4MTAxOC8zNTA0OTYxODYtYmY5OGZjY2ItMWUyYy00MmEyLTlkMjgtZTZmOWU0ZGNlMzk2LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNDA3MTklMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjQwNzE5VDE3MDc1NlomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPThmNjY2NzdiZTRjMzJhOTJkMzFiNDc4MDFkNmEzMjZlMmRiNGQwYjhlNWRlNjUzMmJjZTg4YjUyNmZjYTBiM2EmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JmFjdG9yX2lkPTAma2V5X2lkPTAmcmVwb19pZD0wIn0.AUnTKl1eNUTb7yWPM4vU12by6zx7qKFu5Z78PNQcWBY)
 
+So with the above we could allow each car to use the same `engine` object but we would prevent that engine object from being updated. We can have the `mustang` and `camaro` object refer to the same `engine` object as long as its **read only**. This may not be the best solution but it definitely would solve the problem.
+
+Fix #2 would be more satisfying and more appropriate:
+
 
 
 
