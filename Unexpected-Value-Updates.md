@@ -140,6 +140,13 @@ We now have two ways to solve the problem, but they are custom tailored to this 
 
 From Fix #1, the rule we can take away is:
 
+![](https://private-user-images.githubusercontent.com/13081018/350499866-a7eb1637-5a3c-4091-92ca-3e2ac79e4996.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjE0MDk5NjIsIm5iZiI6MTcyMTQwOTY2MiwicGF0aCI6Ii8xMzA4MTAxOC8zNTA0OTk4NjYtYTdlYjE2MzctNWEzYy00MDkxLTkyY2EtM2UyYWM3OWU0OTk2LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNDA3MTklMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjQwNzE5VDE3MjEwMlomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTU5NWNiNjRhMjU5ZDYyMmU0ZjI2MzRkNDNjOWU0N2IyOGU2Nzc0YTliYTYyZjFjNDNhN2E0OTFmNThmYTAxMzYmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JmFjdG9yX2lkPTAma2V5X2lkPTAmcmVwb19pZD0wIn0.5RA-SptejZpdQ2SUyxYd2HnYbsTbV4dupfpuSz0-sPE)
+
+We can enforce the rule to allow multiple things as long as it is read-only.
+
+From Fix #2 the rule can be:
+
+
 
 
 
