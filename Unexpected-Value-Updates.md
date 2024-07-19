@@ -1,41 +1,7 @@
-```rust
-#[derive(Debug)]
-struct Account {
-    id: u32,
-    balance: i32,
-    holder: String,
-}
+![](https://private-user-images.githubusercontent.com/13081018/350392815-7bb01551-b4b3-4ba0-93b9-145800b67202.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjEzOTM0MjEsIm5iZiI6MTcyMTM5MzEyMSwicGF0aCI6Ii8xMzA4MTAxOC8zNTAzOTI4MTUtN2JiMDE1NTEtYjRiMy00YmEwLTkzYjktMTQ1ODAwYjY3MjAyLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNDA3MTklMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjQwNzE5VDEyNDUyMVomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTA5MGUyNzhlYzU2ZWQ5MThhN2NmYjcwNzk0NjVlNzljNDEwYjBlZmVkNmNhY2NiZDQ5ODQxYzcxYzViZmYzMjYmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JmFjdG9yX2lkPTAma2V5X2lkPTAmcmVwb19pZD0wIn0.pV3Pfw8cHmzJze72r110Lv7jB6EW7OU22lSNwb0lOpI)
 
-impl Account {
-    fn new(id: u32, holder: String) -> Self {
-        Account {
-            id,
-            holder,
-            balance: 0,
-        }
-    }
-}
+When we try to print out our `account` twice in a row, we get this very mysterious error message. This is where we have to start talking about **Ownership**, **Borrowing**, and **Lifetimes**.
 
-#[derive(Debug)]
-struct Bank {
-    accounts: Vec<Account>,
-}
 
-impl Bank {
-    fn new() -> Self {
-        Bank { accounts: vec![] }
-    }
-}
 
-fn print_account(account: Account) {
-    println!("{:#?}", account);
-}
 
-fn main() {
-    let bank = Bank::new();
-    let account = Account::new(1, String::from("me"));
-
-    print_account(account);
-    print_account(account);
-}
-```
