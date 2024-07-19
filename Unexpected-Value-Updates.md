@@ -2,6 +2,17 @@
 
 When we try to print out our `account` twice in a row, we get this very mysterious error message. This is where we have to start talking about **Ownership**, **Borrowing**, and **Lifetimes**.
 
+![](https://private-user-images.githubusercontent.com/13081018/350395939-c84fb60c-043e-44ef-a868-c420eb4072ce.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjEzOTQxMDIsIm5iZiI6MTcyMTM5MzgwMiwicGF0aCI6Ii8xMzA4MTAxOC8zNTAzOTU5MzktYzg0ZmI2MGMtMDQzZS00NGVmLWE4NjgtYzQyMGViNDA3MmNlLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNDA3MTklMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjQwNzE5VDEyNTY0MlomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTlkMjQ5YWM2NjU3NmM0ODhhNmQ1YWMwNTUzNzc1NWNjODdlYWU1NTE3ZTc0Yzc5Njk4MjU2OGE2ODA0MGU2MDImWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JmFjdG9yX2lkPTAma2V5X2lkPTAmcmVwb19pZD0wIn0.rGR_wCYq621VKmjWZS3SIbld51tVJM1RLecUJDlH_Uc)
+
+These three systems are closely connected to where they are almost the same topic.
+
+Understanding these three systems are challenging, but the benefit is once understood, you mastered 90% of the difficulty in Rust. Everything else is easy.
+
+These three systems dramatically change how you write programs and how you write code, so to some extent you will have to throw away your existing programming knowledge.
+
+
+
+
 
 
 
