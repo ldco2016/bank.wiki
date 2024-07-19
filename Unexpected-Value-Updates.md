@@ -28,9 +28,95 @@ To really understand what **ownership** does for us, lets do a side project (in 
 
 The JavaScript version of this program will have a very small bug in it, intentionally. It will be small but nasty and when I rewrite this program in Rust, adding that bug will be completely impossible, so we will not even be able to compile the program. We will quickly learn that the **ownership** system will save us from introducing a bug that can be easily introduced in another programming language.
 
+![](https://private-user-images.githubusercontent.com/13081018/350447569-ef135038-d9ce-4e83-a227-8f16545011d5.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjE0MDIzOTQsIm5iZiI6MTcyMTQwMjA5NCwicGF0aCI6Ii8xMzA4MTAxOC8zNTA0NDc1NjktZWYxMzUwMzgtZDljZS00ZTgzLWEyMjctOGYxNjU0NTAxMWQ1LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNDA3MTklMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjQwNzE5VDE1MTQ1NFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTkzZmFjYzUzZWM5ODIwOTcxOGFlYjViMDE4NGFiZTY5N2ViZGUxNzUyYWNlZTY4NjhmNGEyNzRjYzNhM2UwYzQmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JmFjdG9yX2lkPTAma2V5X2lkPTAmcmVwb19pZD0wIn0.EiCB3WZXS1JxLPjAqrUyoOyyelcc-laOyQovyZTcUDw)
 
+Here is the sample program, this will model two different cars represented as an object called a `mustang` and the second object will be another type of American car called `camaro`. Both have a **name** property and an **engine** property and for each of them the value of the **engine** will be an object like this: `{ working: true }`.
 
+So we are saying `if car.name == 'Mustang'` change the `car.engine.working` from `true` to `false`.
 
+That's the entire program.
+
+```javascript
+const engine = {
+  working: true
+};
+
+const mustang = {
+  name: 'Mustang',
+  engine: engine
+};
+
+const camaro = {
+  name: 'Camaro',
+  engine: engine
+};
+
+function checkEngine(car) {
+  if (car.name === 'Mustang') {
+    car.engine.working = false;
+  }
+}
+```
+
+If you are an experienced JavaScript engineer you almost immediately can see the bug, if not, we will go over it.
+
+If I print out `mustang`:
+
+```
+engine: {working: true}name: "Mustang"[[Prototype]]: Object
+```
+I have an engine that starts out as working. If I print out my `camaro`, I yet again have an engine that starts out as working: 
+
+```
+{name: 'Camaro', engine: {…}}
+engine
+: 
+{working: true}
+name
+: 
+"Camaro"
+[[Prototype]]
+: 
+Object
+```
+
+Exactly what I want.
+
+Now here is the bug, I will call `checkEngine(mustang)` and I get no errors...okay.
+
+Now lets print the `mustang` again and recall that it initially had a working engine.
+
+```
+
+{name: 'Mustang', engine: {…}}
+engine
+: 
+{working: false}
+name
+: 
+"Mustang"
+[[Prototype]]
+: 
+Object
+```
+Now `working` is changed to `false` and thats good because we passed `mustang` to `checkEngine()` and we wanted to change it to false because its specifically a mustang, but now out of curiosity I will take a look at camaro.
+
+```
+camaro
+{name: 'Camaro', engine: {…}}
+engine
+: 
+{working: false}
+name
+: 
+"Camaro"
+[[Prototype]]
+: 
+Object
+```
+Wait a minute, the `camaro` `working` property has been changed to `false`, I did not expect that....that is the bug.
+
+Clearly there is a bug in here, lets look at the next diagram and understand this bug, which is a trivial bug, but it will help us understand what **ownership** is doing for us.
 
 
 
