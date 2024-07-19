@@ -10,6 +10,10 @@ Understanding these three systems are challenging, but the benefit is once under
 
 These three systems dramatically change how you write programs and how you write code, so to some extent you will have to throw away your existing programming knowledge.
 
+Let's dive in!
+
+
+
 
 
 
