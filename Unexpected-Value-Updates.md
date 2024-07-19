@@ -132,6 +132,15 @@ So with the above we could allow each car to use the same `engine` object but we
 
 Fix #2 would be more satisfying and more appropriate:
 
+![](https://private-user-images.githubusercontent.com/13081018/350498743-8a245ce1-2288-499f-81d9-e7b113cab7d5.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjE0MDk3NTEsIm5iZiI6MTcyMTQwOTQ1MSwicGF0aCI6Ii8xMzA4MTAxOC8zNTA0OTg3NDMtOGEyNDVjZTEtMjI4OC00OTlmLTgxZDktZTdiMTEzY2FiN2Q1LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNDA3MTklMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjQwNzE5VDE3MTczMVomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTBiZDI4YzUyYzY5MTA4MzNlYWY3MGM3NTA5MmM3MGE5OGIzZGQ3MzJmYTBkZTM3NTg4M2ZhMGU3ZTE2MTNiZjkmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JmFjdG9yX2lkPTAma2V5X2lkPTAmcmVwb19pZD0wIn0.K2KHhIj6vVyzyeHsM2bZI_Zvdi-Or9ByEVgMb-PLvBM)
+
+We could simply make two separate engines. This will not cause unexpected updates.
+
+We now have two ways to solve the problem, but they are custom tailored to this example. What lesson can we learn to not make mistakes on future projects no matter what language I use? Are there any rules we can think of to apply to future projects without running into this bug again?
+
+From Fix #1, the rule we can take away is:
+
+
 
 
 
