@@ -23,4 +23,11 @@ fn main() {
 
 The above is an example of violating rules 1 and 2.
 
+![](https://private-user-images.githubusercontent.com/13081018/350992347-4edbd4cd-5f0a-4433-9834-e5fe3b7c8b1e.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjE2NTcwMTIsIm5iZiI6MTcyMTY1NjcxMiwicGF0aCI6Ii8xMzA4MTAxOC8zNTA5OTIzNDctNGVkYmQ0Y2QtNWYwYS00NDMzLTk4MzQtZTVmZTNiN2M4YjFlLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNDA3MjIlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjQwNzIyVDEzNTgzMlomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPThlNDZhNDM2MWZjMDM4OTU3MmNkNDk4Mzk1N2NlNjJhYjVlNjVhZjgzMzgzNDUzZGQ5NzllNGU0MmNhZmQxZDgmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JmFjdG9yX2lkPTAma2V5X2lkPTAmcmVwb19pZD0wIn0.vEJUZrFkoPpql8GJaMnTSlPP9rNp5H4v4KvF8D40LkI)
+
+Somewhere in memory we are creating a new value, here its the 'bank' value. So somewhere in memory is an instance of our bank struct and we want to work with it in some kind of way.
+
+Now lets think about all the different locations inside this `main` function where we can assign this 'bank' value to. In this case I think there are two locations where can assign that value. The first is the bank binding and the second is the other_bank binding.
+
+
 
