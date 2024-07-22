@@ -41,5 +41,13 @@ Then when we go to `println!()`, we are saying I want to print whatever value is
 
 ![](https://private-user-images.githubusercontent.com/13081018/350998867-186505d9-3bc6-4387-b413-16b83af5772f.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjE2NTgxOTMsIm5iZiI6MTcyMTY1Nzg5MywicGF0aCI6Ii8xMzA4MTAxOC8zNTA5OTg4NjctMTg2NTA1ZDktM2JjNi00Mzg3LWI0MTMtMTZiODNhZjU3NzJmLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNDA3MjIlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjQwNzIyVDE0MTgxM1omWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWU4YTI1NDRhYTYxNWMyMjQ0ZGQwN2JkMWVkZTg1MmY0ZGE1ODQxOWM1YjMwYTgyZDA0NGUxOTM1OGViMjA0ZGImWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JmFjdG9yX2lkPTAma2V5X2lkPTAmcmVwb19pZD0wIn0.gzEON8FcEmuwiTQN9RhdfE1QlqG4257LMJMiElmvOW0)
 
+There is no value there!
+
+So we end up getting an error.
+
+So every value is **owned** by a **single variable** at a time. Then whenever we reassign that value to another variable, the value moves and the old variable cant't be used to access the value anymore.
+
+![](
+
 
 
