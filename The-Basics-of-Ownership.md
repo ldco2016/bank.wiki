@@ -4,4 +4,23 @@
 
 Let's take a look at rules 1 and 2:
 
+![](https://private-user-images.githubusercontent.com/13081018/350705588-5d28bb98-52c0-4e93-a6fa-94f9ea7a1d10.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjE2NTY2ODMsIm5iZiI6MTcyMTY1NjM4MywicGF0aCI6Ii8xMzA4MTAxOC8zNTA3MDU1ODgtNWQyOGJiOTgtNTJjMC00ZTkzLWE2ZmEtOTRmOWVhN2ExZDEwLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNDA3MjIlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjQwNzIyVDEzNTMwM1omWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTQwMTg1NzAyN2U5NjUyMzI3ZWIzOWQxMzA2YjY4ZDNhM2Y1NzMxOTRhMmU3ZjE2OWE0MWFiNDZiNjNhNmE3ZGYmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JmFjdG9yX2lkPTAma2V5X2lkPTAmcmVwb19pZD0wIn0.vyLkOxcytJ5KgZxccBj1nLcsVeuyaPVotBJJthsCxzI)
+
+Rule 1, every value we create inside of a Rust program, is going to be __owned__ by a **single variable** at a time.
+Rule 2, reassigning the value to another variable **moves** the value. Whenever we move a value, the old variable can't be used to access the value anymore.
+
+Let's write out a quick example to investigate these rules a bit.
+
+```rust
+fn main() {
+    let bank = Bank::new();
+
+    let other_bank = bank;
+
+    println!("{:#?}", bank);
+}
+```
+
+The above is an example of violating rules 1 and 2.
+
 
