@@ -29,5 +29,15 @@ Somewhere in memory we are creating a new value, here its the 'bank' value. So s
 
 Now lets think about all the different locations inside this `main` function where we can assign this 'bank' value to. In this case I think there are two locations where can assign that value. The first is the bank binding and the second is the other_bank binding.
 
+![](https://private-user-images.githubusercontent.com/13081018/350995579-d9e6e5c6-efb6-4ce1-868c-6568f7a26547.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjE2NTc2MTUsIm5iZiI6MTcyMTY1NzMxNSwicGF0aCI6Ii8xMzA4MTAxOC8zNTA5OTU1NzktZDllNmU1YzYtZWZiNi00Y2UxLTg2OGMtNjU2OGY3YTI2NTQ3LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNDA3MjIlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjQwNzIyVDE0MDgzNVomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTBkYmVjZDEwNWRlY2E2OGM4NDdiZTg2ZmY1ODI1ZGZmNmNiNzg3ODUxOWQ1NGRhODQ2ZDUxYjQzMjliMjM3MGYmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JmFjdG9yX2lkPTAma2V5X2lkPTAmcmVwb19pZD0wIn0.umoPpouStJNCcD9mvgxtaFrq87Vx6e8prYyRrsvbNy0)
+
+The next thing I want to do is imagine what happens behind the scenes, when we run this code line by line.
+
+When this function runs, we create our bank value and assign it to the bank binding. At that point in time, the bank binding is the owner of the bank value or the value is owned by the bank binding. At this point in time the bank value can only be __owned__ by a single binding.
+
+The second line of code says take whatever value the bank binding owns and move it to the other_bank binding. So we are executing a move of this value from bank binding to other_bank binding which leaves the original bank binding with no value.
+
+Then when we go to `println!()`, we are saying I want to print whatever value is right there...study the diagram below to see what there we are referring to:
+
 
 
