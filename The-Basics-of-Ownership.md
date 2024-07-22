@@ -47,7 +47,9 @@ So we end up getting an error.
 
 So every value is **owned** by a **single variable** at a time. Then whenever we reassign that value to another variable, the value moves and the old variable cant't be used to access the value anymore.
 
-![](
+![](https://private-user-images.githubusercontent.com/13081018/351000184-a54a9504-940e-4baa-9db5-f1a5f662e111.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjE2NTg0MjUsIm5iZiI6MTcyMTY1ODEyNSwicGF0aCI6Ii8xMzA4MTAxOC8zNTEwMDAxODQtYTU0YTk1MDQtOTQwZS00YmFhLTlkYjUtZjFhNWY2NjJlMTExLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNDA3MjIlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjQwNzIyVDE0MjIwNVomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTQwZjZhODIxYjg3NjE0OWIzNTg4NTczZGU1NDYwMzVmYjU1Y2RlNzY0NjdhYzE3ZTRhZWUxYWFkZWY0MDAwNjAmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JmFjdG9yX2lkPTAma2V5X2lkPTAmcmVwb19pZD0wIn0.IS9TV9lhsYUq4L0qqBNEzv5ktuTLOFj-TLjDw7qd6Ls)
+
+Structs and vectors can also own values as well.
 
 
 
