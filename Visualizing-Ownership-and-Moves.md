@@ -1,0 +1,1 @@
+At the top is the simplified version and at the bottom is the full version of these rules.
