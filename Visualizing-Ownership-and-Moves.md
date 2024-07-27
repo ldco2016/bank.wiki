@@ -24,6 +24,12 @@ We can have owners that are function arguments, in addition to other kinds of da
 
 This time its a bit more confusing and more complicated, because we have a value that is going to be the owner of another value. So lets break this down and think about what is happening behind the scenes.  
 
+![](https://private-user-images.githubusercontent.com/13081018/352781607-e1f5313c-1232-4c96-8036-2d2256db45bb.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjIxMjM3NzQsIm5iZiI6MTcyMjEyMzQ3NCwicGF0aCI6Ii8xMzA4MTAxOC8zNTI3ODE2MDctZTFmNTMxM2MtMTIzMi00Yzk2LTgwMzYtMmQyMjU2ZGI0NWJiLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNDA3MjclMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjQwNzI3VDIzMzc1NFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWZjZjYwMjkxODc0NzJhYzRkODMyNDkwYjFjZGRjZTZkN2Y3ZWE3NmNlOTkyZTA4YjVhY2IwMTc2ZjBhNWZhNTImWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JmFjdG9yX2lkPTAma2V5X2lkPTAmcmVwb19pZD0wIn0.HeiiyXdw983AEpWt76se2lL--xe2gyVltLCMg_qO6Ko)
+
+We're making a brand new account and assign that value to the **'account' binding**. THen on the next line of code we create a new vector and inside that vector we take ownership of the account value and so we move the **Account Value** and moving it into the vector and so now we take that entire value and assign it to `list_of_accounts`. So the vector of account value is being moved it to the `list_of_accounts` binding and then when we try to list the `accounts` its a reference to `'account' binding` and there is **NO VALUE** there.
+
+
+
 
 
 
