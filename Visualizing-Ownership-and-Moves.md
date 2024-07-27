@@ -15,3 +15,9 @@ The **'account' binding** is the owner of the **'Account' value**
 ![](https://private-user-images.githubusercontent.com/13081018/352775127-0d3b5f41-137e-4ce0-84de-a9979e14c914.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjIxMTExNDksIm5iZiI6MTcyMjExMDg0OSwicGF0aCI6Ii8xMzA4MTAxOC8zNTI3NzUxMjctMGQzYjVmNDEtMTM3ZS00Y2UwLTg0ZGUtYTk5NzllMTRjOTE0LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNDA3MjclMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjQwNzI3VDIwMDcyOVomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWMzNDkyMmZmOTFlZDMwZmY4ZTc1MDg3MDU1MmQ5YjE1Yjg5NjU4NTUyMjcyZjIyOTdiY2E4MmYwMWMxYWY5ZGUmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JmFjdG9yX2lkPTAma2V5X2lkPTAmcmVwb19pZD0wIn0.SpdW1cC5uqehqCtlsbfBxyIokiXYvbDUIGDvUp9bYjE)
 
 THen we call `print_account(account);` and pass in the account binding and so we take that value and move it to the **'print_account' function #1** and now it shows up there as the `account` argument.
+
+Back inside the `main()` function, the next line of code is to call `print_account(account);` again and we are going to again reference the account binding. And so we say I want to use whatever value the **'account' binding** is owning, but there is NO VALUE! there.
+
+We can have owners that are function arguments, in addition to other kinds of data structures. Lets look at the case where the owner is a data structure right now.
+
+
