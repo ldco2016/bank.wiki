@@ -42,6 +42,11 @@ So now we go to the `bank` binding and look at the value it owns, which is **Vec
 
 As usual on the first line we are creating a brand new value and a string value as well and we eventually get back an account value. So we take the **String Value** and put it into the new function and get back the **Account Value** that is a struct that has a `holder` field.
 
+![](https://private-user-images.githubusercontent.com/13081018/352785523-072d0ed4-7c8d-41a9-961c-43d3cbdb56d0.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjIxMzI1OTQsIm5iZiI6MTcyMjEzMjI5NCwicGF0aCI6Ii8xMzA4MTAxOC8zNTI3ODU1MjMtMDcyZDBlZDQtN2M4ZC00MWE5LTk2MWMtNDNkM2NiZGI1NmQwLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNDA3MjglMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjQwNzI4VDAyMDQ1NFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTM5OGE1MzM0OWM2MWU5M2FjMTdlOGIyODBmNTUyNmEzNzFlMDczNzc3OWE5ZmFjNmMzMTM4MWMxMzkxYWRlODMmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JmFjdG9yX2lkPTAma2V5X2lkPTAmcmVwb19pZD0wIn0.3ehA7wNlHvULVWsjl_IgTp1ued02jdm5W8m0eoeg17w)
+
+So we take the entire **Account Value** and assign it to **'account' binding**. Then on the next line we call `print_account(account);` and we pass in whatever value is owned by the account binding so it moves down to **'print_account' function**. And then finally the print line statement we are looking at whatever is currently being held by the account binding but there is nothing there.
+
+
 
 
 
