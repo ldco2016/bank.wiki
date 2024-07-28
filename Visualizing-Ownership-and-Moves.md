@@ -38,6 +38,10 @@ So now `bank` is the owner of **Bank Value**
 
 So now we go to the `bank` binding and look at the value it owns, which is **Vec<Account>Value** and with the second line we are now saying we want to move it to **'accounts' binding**. Then on the next line we look at `bank.accounts`, which is looking at the **'bank' binding**, specifically at the **'accounts' field** and **NO VALUE** and so we end up getting an error. So just about everything can own a value, not just variables, but a field on a struct, a vector can own a value.
 
+![](https://private-user-images.githubusercontent.com/13081018/352785406-86eca63d-c981-406f-b51c-312fb13d781d.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjIxMzIzNTAsIm5iZiI6MTcyMjEzMjA1MCwicGF0aCI6Ii8xMzA4MTAxOC8zNTI3ODU0MDYtODZlY2E2M2QtYzk4MS00MDZmLWI1MWMtMzEyZmIxM2Q3ODFkLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNDA3MjglMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjQwNzI4VDAyMDA1MFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTZkMmM3MDdiNjg4YjI5NzFkN2YyMGQ3MWM3YmY1OGM4ZDk2YTQ1MWY2OGEyMzk1MmI0NDJhOTUzMjZhMDIzNDUmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JmFjdG9yX2lkPTAma2V5X2lkPTAmcmVwb19pZD0wIn0.anS6lzG7XYUx_O3mWW2EYUNx5IehIaU49xgOilWGwcU)
+
+As usual on the first line we are creating a brand new value and a string value as well and we eventually get back an account value. So we take the **String Value** and put it into the new function and get back the **Account Value** that is a struct that has a `holder` field.
+
 
 
 
