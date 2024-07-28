@@ -34,6 +34,12 @@ So on the first line of code we make a new value with `Bank::new()` and this is 
 
 ![](https://private-user-images.githubusercontent.com/13081018/352783248-41a5e2c2-733d-4f4e-ad12-012ba26f293a.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjIxMjc0NjMsIm5iZiI6MTcyMjEyNzE2MywicGF0aCI6Ii8xMzA4MTAxOC8zNTI3ODMyNDgtNDFhNWUyYzItNzMzZC00ZjRlLWFkMTItMDEyYmEyNmYyOTNhLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNDA3MjglMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjQwNzI4VDAwMzkyM1omWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTEzNjY2MDg5M2ViMjYxNThhNDcyNzA1MDVmMmZhNmU5Y2VlODE3OWVhNzdlODRiNTQwM2ZjZTI3ZWIyNmMzNGImWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JmFjdG9yX2lkPTAma2V5X2lkPTAmcmVwb19pZD0wIn0.qCdOtQu6Km_-6CplQzniqBshABHt-9HhTVJsOeBXQWE)
 
+So now `bank` is the owner of **Bank Value**
+
+So now we go to the `bank` binding and look at the value it owns, which is **Vec<Account>Value** and with the second line we are now saying we want to move it to **'accounts' binding**. Then on the next line we look at `bank.accounts`, which is looking at the **'bank' binding**, specifically at the **'accounts' field** and **NO VALUE** and so we end up getting an error. So just about everything can own a value, not just variables, but a field on a struct, a vector can own a value.
+
+
+
 
 
 
