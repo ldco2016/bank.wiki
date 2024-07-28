@@ -50,6 +50,16 @@ So we take the entire **Account Value** and assign it to **'account' binding**. 
 
 Now we are taking one field off this struct and moving it to the `print_holder()` function and we tried to move the entire original `account` struct.
 
+![](https://private-user-images.githubusercontent.com/13081018/352785809-cca9545e-1b77-495e-8d25-b99d999b40fa.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjIxMzMxNDAsIm5iZiI6MTcyMjEzMjg0MCwicGF0aCI6Ii8xMzA4MTAxOC8zNTI3ODU4MDktY2NhOTU0NWUtMWI3Ny00OTVlLThkMjUtYjk5ZDk5OWI0MGZhLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNDA3MjglMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjQwNzI4VDAyMTQwMFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWJjZjJmNmQ2YmQzOTUyNWE2Mzk4NjkyMWMzNjFjOGYwZGFiMzYyNGI2MDBlNDY1YTJhMTQ2MWFlNmE1Zjk1ODYmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JmFjdG9yX2lkPTAma2V5X2lkPTAmcmVwb19pZD0wIn0.Q85F2rzZxGueysGRhD4SOuIoBdhHCQoO8ghObttd_b0)
+
+So once again we create our value, a String value that we place inside the `Account` struct and then take that entire value and assign it to the **'account' binding**. Then on the next line down we call `print_holder(account.holder);`. We can imagine that we are going to the **account binding** and whatever value is owned by that and looking at the `holder` field and whatever value is there we move it to **print_holder function**. Then on the next line when we call `print_account(account);`, we still have a value inside the **account binding** with the **holder field**, its just that a portion has already been moved out and you might think that this kind of works but Rust does not want you to use values that have been partially moved.
+
+So when we try to print `account` they see a value there but does it have all its required fields? No, we removed a portion of it.
+
+We moved a part of the data out so we cannot use this entire thing.
+
+There is a lot of variation and a lot of corner cases and we have to visualize it like in this wiki. It will go a long way towards helping understand ownership.
+
 
 
 
