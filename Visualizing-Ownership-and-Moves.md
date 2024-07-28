@@ -46,6 +46,10 @@ As usual on the first line we are creating a brand new value and a string value 
 
 So we take the entire **Account Value** and assign it to **'account' binding**. Then on the next line we call `print_account(account);` and we pass in whatever value is owned by the account binding so it moves down to **'print_account' function**. And then finally the print line statement we are looking at whatever is currently being held by the account binding but there is nothing there.
 
+![](https://private-user-images.githubusercontent.com/13081018/352785750-309d5ec7-d6b8-4c67-8d45-e4a1d0c2a8c9.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjIxMzMwMjAsIm5iZiI6MTcyMjEzMjcyMCwicGF0aCI6Ii8xMzA4MTAxOC8zNTI3ODU3NTAtMzA5ZDVlYzctZDZiOC00YzY3LThkNDUtZTRhMWQwYzJhOGM5LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNDA3MjglMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjQwNzI4VDAyMTIwMFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTFiZjliMmU1M2IyOWQwMmM0YzUyOWFjOTI4MWFmNjgyZGMzMTliZTJmNzUxNWEyZDhiYWQ5YzNjNDJkNTgxNzgmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JmFjdG9yX2lkPTAma2V5X2lkPTAmcmVwb19pZD0wIn0.lgLdHOZJ4vofwaD41dDmaHNkwSxacbDe9mqUB8lEiBk)
+
+Now we are taking one field off this struct and moving it to the `print_holder()` function and we tried to move the entire original `account` struct.
+
 
 
 
