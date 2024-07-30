@@ -1,0 +1,1 @@
+The borrow system creates references to a value, these references allows us to refer to a value without moving it to a new owner.
