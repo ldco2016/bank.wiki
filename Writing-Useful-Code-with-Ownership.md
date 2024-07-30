@@ -1,0 +1,1 @@
+How do we get to print this twice without running into ownership issues?
