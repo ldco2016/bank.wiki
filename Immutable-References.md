@@ -1,1 +1,8 @@
-The borrow system creates references to a value, these references allows us to refer to a value without moving it to a new owner.
+The borrow system creates references to a value, these references allows us to refer to a value without moving it to a new owner inside our codebase.
+
+![](https://private-user-images.githubusercontent.com/13081018/353471764-04bf26fe-db44-4343-8fe1-d3ca697f11b4.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjIzNDU2OTgsIm5iZiI6MTcyMjM0NTM5OCwicGF0aCI6Ii8xMzA4MTAxOC8zNTM0NzE3NjQtMDRiZjI2ZmUtZGI0NC00MzQzLThmZTEtZDNjYTY5N2YxMWI0LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNDA3MzAlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjQwNzMwVDEzMTYzOFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTdjNTQ0Y2MxODE0YzIyNjRkOTI2NjA3YTAwYTcwOTE2Njg4MWFjNGVjMzhiNWI5ZDNmMmVhYWM5NWY5OTU5MTYmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JmFjdG9yX2lkPTAma2V5X2lkPTAmcmVwb19pZD0wIn0.jyMVr1pgojP5Wa0lWFqhxr-aBiLWJZ165FSPsyCgJJI)
+
+Anytime you want to make a value and use it in several different locations, passing it as a function argument or referring to it in a struct or anything like that, so changing the ownership is tedious, so a good solution is to use a reference where we use the ampersand operator which has slightly different behavior depending upon where you use it in the codebase.
+
+
+
