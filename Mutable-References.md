@@ -22,6 +22,72 @@ So this is an example of a way to do things thats is tedious, so I do not recomm
 
 
 
-Lets focus on its counterpart which is a writable or mutable reference. Lets start by going over how to change data inside of our application:
+Lets focus on its counterpart which is a writable or mutable reference. Lets start by going over how to change data inside of our application.
 
 Its tedious because whenever we write in some function to change some data we have to remember to always return the value that we updated and when we received that value back we have to reassign it back to the original owner.
+
+A better way would be to use a writable reference, also known as a mutable reference.
+
+This is how we indicate the type of mutable reference:
+
+```rust
+fn change_account(account: &mut Account) {}
+
+fn main() {
+    let mut account = Account::new(1, String::from("me"));
+```
+Now, inside of `change_account` we can change the `Account` as much as we want like so:
+
+```rust
+fn change_account(account: &mut Account) {
+    account.balance = 10;
+}
+
+fn main() {
+    let mut account = Account::new(1, String::from("me"));
+
+    println!("{:#?}", account);
+}
+```
+We can also make use of a mutable reference to access or read data out of this as well, like so:
+
+```rust
+fn change_account(account: &mut Account) {
+    account.balance = 10;
+
+    println!("{}", account.holder);
+}
+```
+In this case, I don't actually want to do a print, but instead back inside of main I will call `change_account()` and ensure I pass in a mutable reference like so:
+
+```rust
+fn change_account(account: &mut Account) {
+    account.balance = 10;
+}
+
+fn main() {
+    let mut account = Account::new(1, String::from("me"));
+
+    change_account(&mut account);
+
+    println!("{:#?}", account);
+}
+```
+Now I can change over to my terminal and run this with `cargo run -q`:
+
+```
+warning: function `print_account` is never used
+  --> src/main.rs:29:4
+   |
+29 | fn print_account(account: &Account) {
+   |    ^^^^^^^^^^^^^
+
+Account {
+    id: 1,
+    balance: 10,
+    holder: "me",
+}
+```
+And you can see I did successfully update the balance to be `10`.
+
+Let's take a look at a couple of diagrams around mutable references and some rules around them:
