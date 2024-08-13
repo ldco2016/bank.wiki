@@ -23,3 +23,5 @@ So this is an example of a way to do things thats is tedious, so I do not recomm
 
 
 Lets focus on its counterpart which is a writable or mutable reference. Lets start by going over how to change data inside of our application:
+
+Its tedious because whenever we write in some function to change some data we have to remember to always return the value that we updated and when we received that value back we have to reassign it back to the original owner.
