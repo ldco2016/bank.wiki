@@ -99,3 +99,12 @@ The first thing to really understand here is that we can make use of mutable ref
 So anytime you feel like you want to make a value, you want to change the value somewhere else in your codebase, but moving the value would be tedious, well, you are in a scenario where using a mutable reference would be a good idea. Just like readable references, there are a couple of rules we need to know.
 
 5. We can only make a writeable (mutable) reference to a value if there are **no read-only references currently in use**. So if you have any other read-only references in use, you will get an error if you also try to write a mutable reference at the same time. Here is an example to illustrate:
+
+![](https://private-user-images.githubusercontent.com/13081018/357530262-275032d3-8f38-4ac9-97d5-472c7c63dda7.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjM1NzQwMjUsIm5iZiI6MTcyMzU3MzcyNSwicGF0aCI6Ii8xMzA4MTAxOC8zNTc1MzAyNjItMjc1MDMyZDMtOGYzOC00YWM5LTk3ZDUtNDcyYzdjNjNkZGE3LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNDA4MTMlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjQwODEzVDE4Mjg0NVomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTk5YzE1ZGJkY2ViOWFlZjkzY2UyZGVlMzljYTczYTA3MmExNTY3MjlhN2Y1MzE2NTI5MGQ1ZDZlNGFhNDBkY2ImWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JmFjdG9yX2lkPTAma2V5X2lkPTAmcmVwb19pZD0wIn0.3AzgDQRsqXh-9L5KkcXWSZDXCT5_LXQ73e0rdbiQpRY)
+
+I get the error because I have created a read-only or "immutable" ref here: `let account_ref = &account;` and simultaneously, in-memory I tried to have a mutable reference here: `change_account(&mut account);` and that is simply not allowed so we end up getting an error.
+
+5. We can only make a writeable (mutable) reference to a value if there are **no read-only references currently in use**. So if you have any other read-only references in use, you will get an error if you also try to write a mutable reference at the same time. We can only make one mutable ref to a value at a time.
+
+So even if I change the immutable one to mutable, I still get an error because we are only allowed one mutable reference at a time in-memory:
+
