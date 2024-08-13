@@ -108,3 +108,32 @@ I get the error because I have created a read-only or "immutable" ref here: `let
 
 So even if I change the immutable one to mutable, I still get an error because we are only allowed one mutable reference at a time in-memory:
 
+![](https://private-user-images.githubusercontent.com/13081018/357531987-b1241be1-067f-42ac-946d-29753f9aa19b.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjM1NzQzNDIsIm5iZiI6MTcyMzU3NDA0MiwicGF0aCI6Ii8xMzA4MTAxOC8zNTc1MzE5ODctYjEyNDFiZTEtMDY3Zi00MmFjLTk0NmQtMjk3NTNmOWFhMTliLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNDA4MTMlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjQwODEzVDE4MzQwMlomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTk5ZmM5YjQwYTIwZDkxNWNhMzk1MmU5MDBiODY2NWQyZDA4MzA2ODRlM2E3ODdkOGQ2YzM2YmEzNTI3OGEzNTYmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JmFjdG9yX2lkPTAma2V5X2lkPTAmcmVwb19pZD0wIn0.0Z4KCxBvQ-Mx_kvUmB8_iyd16KKmNpY2zXzEmsANyCw)
+
+Now rule number 6:
+
+6. We cannot mutate a value using the owner when any reference to the value exists. Here is an example:
+
+```rust
+fn main() {
+    let mut account = Account::new(1, String::from("me"));
+
+    println!("{:#?}", account);
+}
+```
+In this case, we can absolutely change the value because we used the `mut` key word and we do not have to make a mutable reference, we can use the owner and the current owner is `account` and so if we want to change the value, we can do the following:
+
+```rust
+fn main() {
+    let mut account = Account::new(1, String::from("me"));
+
+    account.balance = 10;
+
+    println!("{:#?}", account);
+}
+```
+
+This will not give me any errors. The issue comes into play when I try to change that value while a reference still exists. Here is an example of breaking rule 6.
+
+
+
