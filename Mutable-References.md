@@ -91,3 +91,11 @@ Account {
 And you can see I did successfully update the balance to be `10`.
 
 Let's take a look at a couple of diagrams around mutable references and some rules around them:
+
+![](https://private-user-images.githubusercontent.com/13081018/357528187-e0bc7364-89fb-495e-bb2a-7877b366b16c.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjM1NzM3MDAsIm5iZiI6MTcyMzU3MzQwMCwicGF0aCI6Ii8xMzA4MTAxOC8zNTc1MjgxODctZTBiYzczNjQtODlmYi00OTVlLWJiMmEtNzg3N2IzNjZiMTZjLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNDA4MTMlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjQwODEzVDE4MjMyMFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTQxNmY1YzYwZDk3YTM4MDBiMDhmMzlhNDNiYTBlZTgzZDZiOTE2ZjdlZjVkY2IyYjBlNTdhNjRiYjk4YzM1ZDQmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JmFjdG9yX2lkPTAma2V5X2lkPTAmcmVwb19pZD0wIn0.o4eXJJrY-Y22GR4BH1XDDC34glDGOfcHPT3O0su7ZVA)
+
+The first thing to really understand here is that we can make use of mutable refs to read or to change a value without moving it. The most common case is any time you make a helper function to change the input value in some way.
+
+So anytime you feel like you want to make a value, you want to change the value somewhere else in your codebase, but moving the value would be tedious, well, you are in a scenario where using a mutable reference would be a good idea. Just like readable references, there are a couple of rules we need to know.
+
+5. We can only make a writeable (mutable) reference to a value if there are **no read-only references currently in use**. So if you have any other read-only references in use, you will get an error if you also try to write a mutable reference at the same time. Here is an example to illustrate:
