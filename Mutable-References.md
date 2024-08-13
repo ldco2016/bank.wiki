@@ -135,5 +135,15 @@ fn main() {
 
 This will not give me any errors. The issue comes into play when I try to change that value while a reference still exists. Here is an example of breaking rule 6.
 
+![](https://private-user-images.githubusercontent.com/13081018/357533379-11378d95-0cbe-436b-9125-eda07ab8d94e.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjM1NzQ2NTQsIm5iZiI6MTcyMzU3NDM1NCwicGF0aCI6Ii8xMzA4MTAxOC8zNTc1MzMzNzktMTEzNzhkOTUtMGNiZS00MzZiLTkxMjUtZWRhMDdhYjhkOTRlLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNDA4MTMlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjQwODEzVDE4MzkxNFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTdlODRjMzBlYmI1OWNhMTllOGUwMTRiZmM5NDY3NmE4NTJhMDk5YTJmMzk2YTIzODU4MGFiNWM4MGJjMmZkOTkmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JmFjdG9yX2lkPTAma2V5X2lkPTAmcmVwb19pZD0wIn0.2MTpEqhfeEsMeBhaGIYbbYH7BO81mPMzS4iBw5DH8ww)
+
+I got this error because I made a mutable reference and then tried changing the value using the current owner of the value and thats not allowed.
+
+It all comes back to this idea, whenever in doubt, **Rust wants to minimize unexpected updates to data.**
+
+The above qualifies as an unexpected update. If you are `account_ref`, waiting to get called here: `change_account(account_ref);`, in between being declared and used, the account was changed.
+
+
+
 
 
