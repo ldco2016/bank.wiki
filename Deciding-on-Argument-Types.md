@@ -21,3 +21,7 @@ Here is the general rule of thumb, but it will not always solve our problems, bu
 - Need to do a calculation with the value? -> **Favor receiving a read-only ref**
 - Need to change the value in some way? -> **Favor receiving a mutable ref**
 
+We might see cases where we need to store something but we might need a reference or mutable reference, but in this case we are trying to add an account to a list of accounts, so that sounds to me like storage, we are storing some kind of value here. So almost definitely we are falling into the first case, so receive ownership of accounts to store it inside a vector of accounts, so `account: Account`.
+
+
+
