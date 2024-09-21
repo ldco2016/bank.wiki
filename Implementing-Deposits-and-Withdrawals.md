@@ -69,4 +69,77 @@ impl Account {
 ```
 Because we are making a change to the struct so we need to receive a mutable reference to self.
 
+And we are trying to add in an additional amount to `balance` like so:
+```rust
+ fn deposit(&mut self, amount: i32) -> i32 {
+        self.balance += amount;
+
+    }
+```
+And then we need to return the balance like so:
+```rust
+fn deposit(&mut self, amount: i32) -> i32 {
+        self.balance += amount;
+        self.balance
+    }
+```
+I will repeat that for withdraw like so:
+```rust
+ fn deposit(&mut self, amount: i32) -> i32 {
+        self.balance += amount;
+        self.balance
+    }
+
+    fn withdraw(&mut self, amount: i32) -> i32 {
+        self.balance -= amount;
+        self.balance
+    }
+```
+We can test them out back in our `main()` function like so:
+```rust
+let mut account = Account::new(1, String::from("me"));
+```
+We declared the `account` as mutable so we can change its balance and then we can do:
+```rust
+fn main() {
+    // do not forget to make bank variable mutable
+    let mut bank = Bank::new();
+    let mut account = Account::new(1, String::from("me"));
+
+    account.deposit(500);
+    account.withdraw(250)
+
+    bank.add_account(account);
+
+    println!("{:#?}", bank);
+}
+```
+So we will then add it to our `bank` and print out the entire `bank`.
+```bash
+➜  bank git:(master) ✗ cargo run -q
+warning: fields `id` and `holder` are never read
+ --> src/main.rs:3:5
+  |
+2 | struct Account {
+  |        ------- fields in this struct
+3 |     id: u32,
+  |     ^^
+4 |     balance: i32,
+5 |     holder: String,
+  |     ^^^^^^
+  |
+  = note: `Account` has a derived impl for the trait `Debug`, but this is intentionally ignored during dead code analysis
+  = note: `#[warn(dead_code)]` on by default
+
+Bank {
+    accounts: [
+        Account {
+            id: 1,
+            balance: 250,
+            holder: "me",
+        },
+    ],
+}
+```
+
 
