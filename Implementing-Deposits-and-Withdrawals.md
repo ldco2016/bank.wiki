@@ -1,0 +1,4 @@
+The next functions we are going to work on are going to be tied to our **Account**. So tied to our **Account**, I want to have two functions that are going to be very similar in nature. One is going to add in some amount of money to the accounts 'balance'. The other is going to remove some amount of money, both of these will be methods because we have to operate on an instance of **Account**. For adding money to an account the method is `deposit()` and taking money out is `withdraw()`. 
+
+#### Accounts
+Our balance is `balance: i32` which is a 32 bit integer and it cannot have a decimal point on it. What works nicely is an argument of `amount: i32`. We have to ask ourselves, is this going to be a value or a reference `&` or a mutable reference `&mut`? Let's consider this in diagram format.
